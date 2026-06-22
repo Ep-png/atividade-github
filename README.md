@@ -1,0 +1,2 @@
+# atividade-github
+&lt;!DOCTYPE html> &lt;html lang="pt-BR"> &lt;head> &lt;meta charset="UTF-8"> &lt;title>Meu Repositório GitHub&lt;/title> &lt;/head> &lt;body> &lt;h1>Bem-vindo(a) ao meu Repositório!&lt;/h1> &lt;h2>sei de nada, só Jesus na causa.&lt;/h2> &lt;p> Meu nome é Ester e sou aluna do curso de desenvoolvimento de sistemas .&lt;/p> &lt;h2>Objetivo&lt;/h2> &lt;p>Estou praticando Git, GitHub e HTML básico.&lt;/p>
